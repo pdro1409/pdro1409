@@ -18,7 +18,7 @@ Sou responsável pela IA e pela arquitetura do CRM da MaquinIA, usado por quase 
 
 | | |
 |---|---|
-| 🤖 **Agente de atendimento** | ~3 mil leads por mês, primeira resposta em ~30 s (mediana), 332 visitas agendadas pela IA |
+| 🤖 **Agente de atendimento** | ~23 mil leads por mês, primeira resposta em ~20 s (mediana) |
 | 🖼️ **Visão computacional** | 177 mil fotos de imóveis classificadas por ambiente, menos de 1% corrigidas pelo corretor |
 | 🎙️ **Transcrição de áudio** | ~28 mil áudios de WhatsApp transcritos por mês |
 | 📊 **Lead score** | ~6 mil leads pontuados automaticamente por mês |
@@ -55,7 +55,7 @@ I lead AI and architecture for MaquinIA's CRM, used by nearly 80 real estate age
 
 | | |
 |---|---|
-| 🤖 **Lead-handling agent** | ~3k leads per month, ~30 s median first response, 332 viewings booked by the AI |
+| 🤖 **Lead-handling agent** | ~23k leads per month, ~20 s median first response |
 | 🖼️ **Computer vision** | 177k property photos classified by room type, under 1% corrected by agents |
 | 🎙️ **Audio transcription** | ~28k WhatsApp voice messages transcribed per month |
 | 📊 **Lead scoring** | ~6k leads scored automatically per month |
