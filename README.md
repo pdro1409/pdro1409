@@ -12,7 +12,7 @@
 
 **AI Engineer** focused on LLM agents running in production.
 
-I lead AI and architecture for MaquinIA's CRM, used by nearly 80 real estate agencies. Its core product is an agent that handles leads 24/7 on WhatsApp and on agency websites: it understands what the client is looking for, searches properties, answers questions, books viewings, and hands the lead off to the right agent.
+I lead AI and architecture for MaquinIA's CRM, used by 76 real estate agencies. Its core product is an agent that handles leads 24/7 on WhatsApp and on agency websites: it understands what the client is looking for, searches properties, answers questions, books viewings, and hands the lead off to the right agent.
 
 ## In production today
 
@@ -53,7 +53,7 @@ I lead AI and architecture for MaquinIA's CRM, used by nearly 80 real estate age
 
 **AI Engineer** focado em agentes de IA com LLM que rodam em produção.
 
-Sou responsável pela IA e pela arquitetura do CRM da MaquinIA, usado por quase 80 imobiliárias. O principal produto é um agente que atende leads 24 horas no WhatsApp e no site: entende o que o cliente procura, busca imóveis, responde dúvidas, agenda visitas e passa o lead para o corretor certo.
+Sou responsável pela IA e pela arquitetura do CRM da MaquinIA, usado por 76 imobiliárias. O principal produto é um agente que atende leads 24 horas no WhatsApp e no site: entende o que o cliente procura, busca imóveis, responde dúvidas, agenda visitas e passa o lead para o corretor certo.
 
 ## O que já está em produção
 
