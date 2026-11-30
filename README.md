@@ -3,49 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="#pt">🇧🇷 Português</a> · <a href="#en">🇺🇸 English</a>
+  <a href="#en">🇺🇸 English</a> · <a href="#pt">🇧🇷 Português</a>
 </p>
-
-<a id="pt"></a>
-
-# Pedro Augusto
-
-**AI Engineer** focado em agentes de IA com LLM que rodam em produção.
-
-Sou responsável pela IA e pela arquitetura do CRM da MaquinIA, usado por quase 80 imobiliárias. O principal produto é um agente que atende leads 24 horas no WhatsApp e no site: entende o que o cliente procura, busca imóveis, responde dúvidas, agenda visitas e passa o lead para o corretor certo.
-
-## O que já está em produção
-
-| | |
-|---|---|
-| 🤖 **Agente de atendimento** | ~23 mil leads por mês, primeira resposta em ~20 s (mediana) |
-| 🖼️ **Visão computacional** | 177 mil fotos de imóveis classificadas por ambiente, menos de 1% corrigidas pelo corretor |
-| 🎙️ **Transcrição de áudio** | ~28 mil áudios de WhatsApp transcritos por mês |
-| 📊 **Lead score** | ~6 mil leads pontuados automaticamente por mês |
-| 🔎 **Agentes internos** | revisão de código e monitoramento de produção |
-
-## Como eu trabalho com IA
-
-- **Regra de negócio em código, não no prompt.** O modelo interpreta e redige; decisões como preço, disponibilidade e para quem transferir ficam em código testável, chamadas por tool calling com saída estruturada.
-- **Medir antes de publicar.** Simulador de conversas e evals automáticos rodam a cada mudança do agente.
-- **Modelo certo para cada tarefa.** OpenAI, Claude e Gemini escolhidos por qualidade, custo e latência.
-- **IA é parte do sistema, não um anexo.** Banco multi-tenant com isolamento por conta (RLS), filas, observabilidade e deploy como qualquer outro serviço.
-
-## Stack
-
-**IA:** OpenAI API · Claude API · Gemini · tool calling · RAG · evals · MCP · Claude Code<br>
-**Backend:** TypeScript · Node.js · NestJS · Python · filas e processamento assíncrono<br>
-**Dados:** PostgreSQL · Supabase · Redis · RLS e multi-tenant<br>
-**Front:** React · Next.js · Tailwind<br>
-**Infra:** Docker · Linux · Nginx · Oracle Cloud · CI/CD
-
-> O código do CRM é privado. Os repositórios públicos aqui são projetos de estudo e trabalhos anteriores.
-
----
 
 <a id="en"></a>
 
-# 🇺🇸 English
+# Pedro Augusto
 
 **AI Engineer** focused on LLM agents running in production.
 
@@ -55,7 +18,7 @@ I lead AI and architecture for MaquinIA's CRM, used by nearly 80 real estate age
 
 | | |
 |---|---|
-| 🤖 **Lead-handling agent** | ~23k leads per month, ~20 s median first response |
+| 🤖 **Lead-handling agent** | ~3k leads per month, ~30 s median first response, 332 viewings booked by the AI |
 | 🖼️ **Computer vision** | 177k property photos classified by room type, under 1% corrected by agents |
 | 🎙️ **Audio transcription** | ~28k WhatsApp voice messages transcribed per month |
 | 📊 **Lead scoring** | ~6k leads scored automatically per month |
@@ -68,6 +31,10 @@ I lead AI and architecture for MaquinIA's CRM, used by nearly 80 real estate age
 - **The right model for each task.** OpenAI, Claude and Gemini chosen by quality, cost and latency.
 - **AI is part of the system, not an add-on.** Multi-tenant database with per-account isolation (RLS), queues, observability and deploys like any other service.
 
+## Open source
+
+**[grounded-agent](https://github.com/pdro1409/grounded-agent)**: a runnable version of the pattern I use in production. The LLM understands and writes, plain code decides, and a deterministic guardrail blocks any reply with a number that isn't in the database. Python, evals in CI, offline mode with no API key.
+
 ## Stack
 
 **AI:** OpenAI API · Claude API · Gemini · tool calling · RAG · evals · MCP · Claude Code<br>
@@ -77,6 +44,47 @@ I lead AI and architecture for MaquinIA's CRM, used by nearly 80 real estate age
 **Infra:** Docker · Linux · Nginx · Oracle Cloud · CI/CD
 
 > The CRM codebase is private. Public repositories here are study projects and earlier work.
+
+---
+
+<a id="pt"></a>
+
+# 🇧🇷 Português
+
+**AI Engineer** focado em agentes de IA com LLM que rodam em produção.
+
+Sou responsável pela IA e pela arquitetura do CRM da MaquinIA, usado por quase 80 imobiliárias. O principal produto é um agente que atende leads 24 horas no WhatsApp e no site: entende o que o cliente procura, busca imóveis, responde dúvidas, agenda visitas e passa o lead para o corretor certo.
+
+## O que já está em produção
+
+| | |
+|---|---|
+| 🤖 **Agente de atendimento** | ~3 mil leads por mês, primeira resposta em ~30 s (mediana), 332 visitas agendadas pela IA |
+| 🖼️ **Visão computacional** | 177 mil fotos de imóveis classificadas por ambiente, menos de 1% corrigidas pelo corretor |
+| 🎙️ **Transcrição de áudio** | ~28 mil áudios de WhatsApp transcritos por mês |
+| 📊 **Lead score** | ~6 mil leads pontuados automaticamente por mês |
+| 🔎 **Agentes internos** | revisão de código e monitoramento de produção |
+
+## Como eu trabalho com IA
+
+- **Regra de negócio em código, não no prompt.** O modelo interpreta e redige; decisões como preço, disponibilidade e para quem transferir ficam em código testável, chamadas por tool calling com saída estruturada.
+- **Medir antes de publicar.** Simulador de conversas e evals automáticos rodam a cada mudança do agente.
+- **Modelo certo para cada tarefa.** OpenAI, Claude e Gemini escolhidos por qualidade, custo e latência.
+- **IA é parte do sistema, não um anexo.** Banco multi-tenant com isolamento por conta (RLS), filas, observabilidade e deploy como qualquer outro serviço.
+
+## Código aberto
+
+**[grounded-agent](https://github.com/pdro1409/grounded-agent)**: versão executável do padrão que uso em produção. O LLM entende e redige, código decide, e uma validação determinística bloqueia qualquer resposta com número que não está no banco. Python, evals no CI, modo offline sem chave de API.
+
+## Stack
+
+**IA:** OpenAI API · Claude API · Gemini · tool calling · RAG · evals · MCP · Claude Code<br>
+**Backend:** TypeScript · Node.js · NestJS · Python · filas e processamento assíncrono<br>
+**Dados:** PostgreSQL · Supabase · Redis · RLS e multi-tenant<br>
+**Front:** React · Next.js · Tailwind<br>
+**Infra:** Docker · Linux · Nginx · Oracle Cloud · CI/CD
+
+> O código do CRM é privado. Os repositórios públicos aqui são projetos de estudo e trabalhos anteriores.
 
 ---
 
